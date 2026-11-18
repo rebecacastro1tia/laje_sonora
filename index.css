@@ -101,6 +101,7 @@ h1, h2, h3 {
     flex-direction: column;
     justify-content: space-between;
     gap: 32px;
+    align-items: flex-start;
 }
 
 .cartaz-lateral p {
@@ -111,5 +112,15 @@ h1, h2, h3 {
 
 .botao {
     background-color: var(--tinta);
-    
+    color: var(--branco);
+    font-weight: 700;
+    text-decoration: none;
+    padding: 16px, 28px;
+    border: none;
+    font-family: var(--fonte-texto) 17px;
+    cursor: pointer; 
+}
+
+.botao:hover {
+    background-color: var(--caixa-dagua);
 }
